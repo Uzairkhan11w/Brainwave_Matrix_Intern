@@ -8,6 +8,16 @@
 </p>
 
 <p>
+  <a href="https://brainwave-matrix-intern.pages.dev/">
+    <img src="https://img.shields.io/badge/Launch_Live_App-brainwave--matrix--intern.pages.dev-16a34a?style=for-the-badge&labelColor=052e16&logo=cloudflarepages&logoColor=white" alt="Launch Live App" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://huggingface.co/uzrkhn/climate-sentiment-roberta">
+    <img src="https://img.shields.io/badge/Model_Weights-Hugging_Face-f59e0b?style=for-the-badge&labelColor=78350f&logo=huggingface&logoColor=white" alt="Hugging Face Model Weights" />
+  </a>
+</p>
+
+<p>
   <a href="https://huggingface.co/uzrkhn/climate-sentiment-roberta">
     <img src="https://img.shields.io/badge/Hugging_Face-uzrkhn%2Fclimate--sentiment--roberta-f59e0b?style=flat-square&labelColor=92400e&logo=huggingface&logoColor=white" alt="Hugging Face Model" />
   </a>
@@ -19,6 +29,7 @@
 </p>
 
 <p>
+  <a href="https://brainwave-matrix-intern.pages.dev/"><strong>Live App</strong></a> &nbsp;/&nbsp;
   <a href="#models">Models</a> &nbsp;/&nbsp;
   <a href="#architecture">Architecture</a> &nbsp;/&nbsp;
   <a href="#benchmarks">Benchmarks</a> &nbsp;/&nbsp;

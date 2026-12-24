@@ -37,7 +37,9 @@ Brainwave_Matrix_Intern/
 
 * 4-class sentiment classification across 43,943 climate change tweets (2015–2018).
 * Reproducible Python pipeline with portable model exports (`linear_tfidf.json`, `xgb_model.ubj`, `lgbm_model.txt`), GPU fine-tuning script, and test suite.
-* Interactive static web app in [`Task2/web/`](./Task2/web) configured for Cloudflare Pages.
+* Interactive static web app in [`Task2/web/`](./Task2/web) hosted on Cloudflare Pages.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-brainwave--matrix--intern.pages.dev-16a34a?style=flat-square&labelColor=052e16&logo=cloudflarepages&logoColor=white)](https://brainwave-matrix-intern.pages.dev/)
 
 > 📄 Read the full documentation [here](./Task2/readme.md)
 
