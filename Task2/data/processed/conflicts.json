@@ -1,0 +1,1245 @@
+[
+  {
+    "core_text":"the concept of global warming was created by and for the chinese in order to make u s manufacturing non competiti",
+    "n_tweets":83,
+    "label_counts":{
+      "Pro":81,
+      "Anti":2
+    },
+    "sample_text":"RT @BernieSanders: 'The concept of global warming was created by and for the Chinese in order to make U.S. manufacturing non-competiti..."
+  },
+  {
+    "core_text":"in the new new world china lectures the united states about climate change and the importance of cooperation betwe",
+    "n_tweets":31,
+    "label_counts":{
+      "Pro":30,
+      "Neutral":1
+    },
+    "sample_text":"RT @AssaadRazzouk: In the new new world, China lectures the United States about climate change and the importance of cooperation betwe..."
+  },
+  {
+    "core_text":"global warming",
+    "n_tweets":16,
+    "label_counts":{
+      "Neutral":13,
+      "Pro":2,
+      "Anti":1
+    },
+    "sample_text":"RT @Thaiherbs: \u0e20\u0e32\u0e1e\u0e19\u0e35\u0e49\u0e2a\u0e37\u0e48\u0e2d\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07 Global warming \u0e2b\u0e23\u0e37\u0e2d\u0e1b\u0e31\u0e0d\u0e2b\u0e32\u0e42\u0e25\u0e01\u0e23\u0e49\u0e2d\u0e19\u0e44\u0e14\u0e49\u0e19\u0e48\u0e32\u0e23\u0e31\u0e01\u0e21\u0e32\u0e01 #\u0e2a\u0e07\u0e2a\u0e32\u0e23\u0e19\u0e49\u0e2d\u0e07\u0e2b\u0e21\u0e35 http:\/\/t.co\/Bq0cKH2pqw"
+  },
+  {
+    "core_text":"nobel prize winning scientist declares global warming fake news i agree with pres trump absolutely",
+    "n_tweets":13,
+    "label_counts":{
+      "News":12,
+      "Anti":1
+    },
+    "sample_text":"Nobel Prize-winning scientist declares global warming 'fake news': 'I agree with Pres. Trump, absolutely'... https:\/\/t.co\/He8VxeuIU6"
+  },
+  {
+    "core_text":"epa head scott pruitt denies that carbon dioxide causes global warming",
+    "n_tweets":11,
+    "label_counts":{
+      "News":10,
+      "Pro":1
+    },
+    "sample_text":"EPA head Scott Pruitt denies that carbon dioxide causes global warming https:\/\/t.co\/kY7njEZK5L"
+  },
+  {
+    "core_text":"climate change",
+    "n_tweets":10,
+    "label_counts":{
+      "Neutral":7,
+      "Pro":3
+    },
+    "sample_text":"Climate change.... https:\/\/t.co\/RTfd86D3BB"
+  },
+  {
+    "core_text":"please stop global warming",
+    "n_tweets":10,
+    "label_counts":{
+      "Pro":9,
+      "Neutral":1
+    },
+    "sample_text":"RT @BBAnimals: please stop global warming... ' ' http:\/\/t.co\/9TUKr2faQP"
+  },
+  {
+    "core_text":"a million bottles a minute world s plastic binge as dangerous as climate change",
+    "n_tweets":9,
+    "label_counts":{
+      "News":7,
+      "Pro":2
+    },
+    "sample_text":"RT @guardian: A million bottles a minute: world's plastic binge 'as dangerous as climate change' https:\/\/t.co\/IAxFDX6tFy"
+  },
+  {
+    "core_text":"the taiwan government should apologize to the whole world making air pollution caused the global warming",
+    "n_tweets":8,
+    "label_counts":{
+      "Pro":7,
+      "Neutral":1
+    },
+    "sample_text":"\u2764The Taiwan government should apologize to the whole world, making air pollution caused the global warming. https:\/\/t.co\/qzuFsmnyYY"
+  },
+  {
+    "core_text":"the mercers trump s billionaire megadonors ramp up climate change denial funding via huffpostpol",
+    "n_tweets":8,
+    "label_counts":{
+      "Pro":5,
+      "News":3
+    },
+    "sample_text":"The Mercers, Trump's billionaire megadonors, ramp up climate change denial funding https:\/\/t.co\/qrckJ3ET0d via @HuffPostPol"
+  },
+  {
+    "core_text":"trump begins tearing up obama s years of progress on tackling climate change",
+    "n_tweets":8,
+    "label_counts":{
+      "News":7,
+      "Pro":1
+    },
+    "sample_text":"RT @guardianeco: Trump begins tearing up Obama's years of progress on tackling climate change https:\/\/t.co\/uzbReIv351"
+  },
+  {
+    "core_text":"this is what climate change looks like",
+    "n_tweets":6,
+    "label_counts":{
+      "Pro":5,
+      "Neutral":1
+    },
+    "sample_text":"This is what climate change looks like https:\/\/t.co\/4EY1mo29qX"
+  },
+  {
+    "core_text":"the white house calls climate change research a waste actually it s required by law",
+    "n_tweets":6,
+    "label_counts":{
+      "Pro":4,
+      "News":2
+    },
+    "sample_text":"The White House calls climate change research a 'waste.' Actually, it's required by law https:\/\/t.co\/2IzNL1juGH"
+  },
+  {
+    "core_text":"oklahoma hits 100 in the dead of winter because climate change is real by nexusmedianews",
+    "n_tweets":6,
+    "label_counts":{
+      "Pro":4,
+      "News":2
+    },
+    "sample_text":"\"Oklahoma hits 100 \u00b0 in the dead of winter, because climate change is real\" by @NexusMediaNews https:\/\/t.co\/qe0bUUX3Y7"
+  },
+  {
+    "core_text":"national geographic asked photographers to show the impact of climate change here s what they shot",
+    "n_tweets":6,
+    "label_counts":{
+      "News":4,
+      "Pro":2
+    },
+    "sample_text":"RT @DavidGrann: National Geographic asked photographers to show the impact of climate change, here's what they shot https:\/\/t.co\/ZtqmoA6Mvy"
+  },
+  {
+    "core_text":"methane serves as an environmental wildcard in climate change risk assessments the arctic institute",
+    "n_tweets":6,
+    "label_counts":{
+      "Pro":5,
+      "News":1
+    },
+    "sample_text":"Methane serves as an environmental \u0301wildcard \u0301 in climate change risk assessments'. -The Arctic Institute... https:\/\/t.co\/HGhxbJo5P5"
+  },
+  {
+    "core_text":"federal scientist cooked climate change books ahead of obama presentation whistle blower charges",
+    "n_tweets":6,
+    "label_counts":{
+      "News":5,
+      "Anti":1
+    },
+    "sample_text":"RT @FoxNews: Federal scientist cooked climate change books ahead of Obama presentation, whistle blower charges https:\/\/t.co\/gZcWlk2XFs"
+  },
+  {
+    "core_text":"brace yourself for a bitterly cold winter as climate change shifts the polar vortex",
+    "n_tweets":6,
+    "label_counts":{
+      "News":4,
+      "Pro":2
+    },
+    "sample_text":"RT @climateprogress: Brace yourself for a bitterly cold winter, as climate change shifts the polar vortex: https:\/\/t.co\/AzExUHPNIL https:\/\/..."
+  },
+  {
+    "core_text":"the seven megatrends that could beat global warming there is reason for hope",
+    "n_tweets":6,
+    "label_counts":{
+      "Pro":3,
+      "News":3
+    },
+    "sample_text":"RT @guardian: The seven megatrends that could beat global warming: 'There is reason for hope' https:\/\/t.co\/9BZMFfJzej"
+  },
+  {
+    "core_text":"trump has selected myron ebell a climate change and global warming skeptic to lead the epa transition team",
+    "n_tweets":6,
+    "label_counts":{
+      "Neutral":5,
+      "Pro":1
+    },
+    "sample_text":"RT @JeffreyGuterman: #Trump has selected Myron Ebell, a climate change and global warming skeptic, to lead the @EPA transition team...."
+  },
+  {
+    "core_text":"agriculture victim of and solution to climate change",
+    "n_tweets":5,
+    "label_counts":{
+      "Pro":4,
+      "News":1
+    },
+    "sample_text":"Agriculture victim of and solution to climate change https:\/\/t.co\/x5gmd3Qe1A"
+  },
+  {
+    "core_text":"future climate change revealed by current climate variations",
+    "n_tweets":5,
+    "label_counts":{
+      "Neutral":4,
+      "Pro":1
+    },
+    "sample_text":"Future climate change revealed by current climate variations - https:\/\/t.co\/by0lkKqUqf https:\/\/t.co\/h6eiXjOamF"
+  },
+  {
+    "core_text":"polar bears are suffering an extreme shortage of food because of climate change",
+    "n_tweets":5,
+    "label_counts":{
+      "News":3,
+      "Pro":2
+    },
+    "sample_text":"RT @CNN: Polar bears are suffering an extreme shortage of food because of climate change https:\/\/t.co\/B3LF6cN0tE"
+  },
+  {
+    "core_text":"un women calls for women to be heard at all levels of decision making regarding climate change",
+    "n_tweets":5,
+    "label_counts":{
+      "Neutral":3,
+      "News":2
+    },
+    "sample_text":"UN Women calls for women to be heard at all levels of decision-making regarding climate change.'... https:\/\/t.co\/ng1Jes3idn"
+  },
+  {
+    "core_text":"if global warming isn t real then explain this",
+    "n_tweets":5,
+    "label_counts":{
+      "Neutral":3,
+      "Pro":2
+    },
+    "sample_text":"RT @MeninistTweet: if global warming isn't real then explain this https:\/\/t.co\/Skrb3P8ubK"
+  },
+  {
+    "core_text":"adoftheday al gore s stirring new climate change ad calls on world leaders",
+    "n_tweets":5,
+    "label_counts":{
+      "Pro":4,
+      "Neutral":1
+    },
+    "sample_text":"#AdoftheDay: Al Gore's stirring new climate change ad calls on world leaders. https:\/\/t.co\/v5Tgo2a5uT https:\/\/t.co\/Oj2aDYthtL"
+  },
+  {
+    "core_text":"as climate change heats up arctic residents struggle to keep their homes arctic arctic",
+    "n_tweets":5,
+    "label_counts":{
+      "News":4,
+      "Pro":1
+    },
+    "sample_text":"RT @amyrightside: As climate change heats up, Arctic residents struggle to keep their homes #Arctic https:\/\/t.co\/yhphKoFDeh #arctic"
+  },
+  {
+    "core_text":"in greenland a once doubtful scientist witnesses climate change s troubling toll",
+    "n_tweets":5,
+    "label_counts":{
+      "News":3,
+      "Pro":2
+    },
+    "sample_text":"RT @stepanenkosn: In Greenland, a once doubtful scientist witnesses climate change's troubling toll https:\/\/t.co\/JRHNHcc1fr"
+  },
+  {
+    "core_text":"silver bullet to suck co2 from air and halt climate change ruled out",
+    "n_tweets":5,
+    "label_counts":{
+      "News":4,
+      "Pro":1
+    },
+    "sample_text":"'Silver bullet' to suck CO2 from air and halt climate change ruled out https:\/\/t.co\/SCN5XAbttc"
+  },
+  {
+    "core_text":"protecting the earth s lungs is crucial if we are to defend the planet s biodiversity and fight global warming",
+    "n_tweets":4,
+    "label_counts":{
+      "Pro":3,
+      "News":1
+    },
+    "sample_text":"RT @AJEnglish: 'Protecting the Earth's lungs is crucial if we are to defend the planet's biodiversity and fight global warming.' https:\/\/t...."
+  },
+  {
+    "core_text":"noam chomsky donald trump s election will accelerate global warming and humanity s race to disaster",
+    "n_tweets":4,
+    "label_counts":{
+      "Pro":2,
+      "News":2
+    },
+    "sample_text":"RT @ElizabethMay: Noam Chomsky: Donald Trump's election will accelerate global warming and humanity's 'race to disaster' | https:\/\/t.co\/1hQ..."
+  },
+  {
+    "core_text":"leodicaprio calls on citizens to vote for people who believe in climate change realdonaldtrump has called it",
+    "n_tweets":4,
+    "label_counts":{
+      "News":3,
+      "Pro":1
+    },
+    "sample_text":"RT @Channel4News: .@LeoDiCaprio calls on citizens to vote for \"people who believe in climate change\"; @realDonaldTrump has called it..."
+  },
+  {
+    "core_text":"a scifi author explains why we won t solve global warming read the blog amreading",
+    "n_tweets":4,
+    "label_counts":{
+      "Neutral":3,
+      "Pro":1
+    },
+    "sample_text":"RT @AMZ0NE A SciFi author explains why we won't solve global warming. Read the blog. \u27a1https:\/\/t.co\/aEK2ofpsiK #amreading"
+  },
+  {
+    "core_text":"it s so nice out lol global warming we re all finna die",
+    "n_tweets":4,
+    "label_counts":{
+      "Neutral":3,
+      "Pro":1
+    },
+    "sample_text":"RT @AngelicaJoy__: It's so nice out LOL global warming, we're all finna die https:\/\/t.co\/8QsUzRURXz"
+  },
+  {
+    "core_text":"now i get it the hot debate over the paris agreement on climate change",
+    "n_tweets":4,
+    "label_counts":{
+      "News":2,
+      "Neutral":2
+    },
+    "sample_text":"Now I Get It: The hot debate over the Paris Agreement on climate change https:\/\/t.co\/eQBj13Z2wG https:\/\/t.co\/M2huwt5BGb"
+  },
+  {
+    "core_text":"researchers say we have three years to act on climate change before it s too late",
+    "n_tweets":4,
+    "label_counts":{
+      "News":3,
+      "Pro":1
+    },
+    "sample_text":"----> Researchers say we have three years to act on climate change before it's too late https:\/\/t.co\/TiiWlfYYv3"
+  },
+  {
+    "core_text":"leodicaprio s new climate change film is now streaming beforetheflood",
+    "n_tweets":4,
+    "label_counts":{
+      "News":3,
+      "Neutral":1
+    },
+    "sample_text":"RT @grist: .@LeoDiCaprio's new climate change film is now streaming https:\/\/t.co\/fyeAxAr54C #BeforeTheFlood https:\/\/t.co\/UYRZXfVWn2"
+  },
+  {
+    "core_text":"michael bloomberg and mark carney how to make a profit from defeating climate change",
+    "n_tweets":4,
+    "label_counts":{
+      "News":3,
+      "Pro":1
+    },
+    "sample_text":"Michael Bloomberg and Mark Carney: How to make a profit from defeating climate change https:\/\/t.co\/JDxKuGlBer https:\/\/t.co\/OjiUE1KsNd"
+  },
+  {
+    "core_text":"in greenland evidence of climate change is written in ice and stone",
+    "n_tweets":4,
+    "label_counts":{
+      "Pro":3,
+      "News":1
+    },
+    "sample_text":"RT @cnni: In Greenland, evidence of climate change is written in ice and stone https:\/\/t.co\/QkfqOg814s https:\/\/t.co\/RuXECfa4sv"
+  },
+  {
+    "core_text":"leading global warming deniers just told us what they want trump to do via motherjones",
+    "n_tweets":4,
+    "label_counts":{
+      "News":2,
+      "Pro":2
+    },
+    "sample_text":"RT @RealMuckmaker: Leading global warming deniers just told us what they want trump to do https:\/\/t.co\/AIUerziYyC via @MotherJones"
+  },
+  {
+    "core_text":"doctors unite to say climate change is making us sick",
+    "n_tweets":4,
+    "label_counts":{
+      "News":3,
+      "Pro":1
+    },
+    "sample_text":"Doctors unite to say climate change is making us sick https:\/\/t.co\/239CIycp8M https:\/\/t.co\/D0VRsl9SzD"
+  },
+  {
+    "core_text":"anti trump actor fights global warming but won t give up 14 homes and private jet",
+    "n_tweets":4,
+    "label_counts":{
+      "Anti":2,
+      "Neutral":2
+    },
+    "sample_text":"RT @theblaze: Anti-Trump actor fights global warming, but won't give up 14 homes and private jet https:\/\/t.co\/183dh8BYBh https:\/\/t.co\/HSvBv..."
+  },
+  {
+    "core_text":"yes global warming will be bad but these scientists say it won t reach the worst case scenario",
+    "n_tweets":4,
+    "label_counts":{
+      "News":3,
+      "Pro":1
+    },
+    "sample_text":"Yes, global warming will be bad. But these scientists say it won't reach the worst-case scenario. https:\/\/t.co\/3QScxGJvm4"
+  },
+  {
+    "core_text":"this is what climate change looks like cnn",
+    "n_tweets":4,
+    "label_counts":{
+      "Pro":3,
+      "News":1
+    },
+    "sample_text":"RT @WorldfNature: This is what climate change looks like - CNN https:\/\/t.co\/3mR7sG9KIU https:\/\/t.co\/1Gro5nv8Jg"
+  },
+  {
+    "core_text":"trump really doesn t want to face these 21 kids on climate change mashable",
+    "n_tweets":4,
+    "label_counts":{
+      "Pro":3,
+      "News":1
+    },
+    "sample_text":"RT @alvinlindsay21: Trump really doesn't want to face these 21 kids on climate change https:\/\/t.co\/ypUAGIqK2D @mashable https:\/\/t.co\/LY4XB..."
+  },
+  {
+    "core_text":"the most effective individual steps to tackle climate change aren t being discussed",
+    "n_tweets":4,
+    "label_counts":{
+      "News":3,
+      "Pro":1
+    },
+    "sample_text":"RT @PaulMcDivitt: The most effective individual steps to tackle climate change aren't being discussed https:\/\/t.co\/0C2gojtcUt https:\/\/t.co\/..."
+  },
+  {
+    "core_text":"usda has begun censoring use of the term climate change emails reveal",
+    "n_tweets":4,
+    "label_counts":{
+      "News":3,
+      "Pro":1
+    },
+    "sample_text":"USDA has begun censoring use of the term 'climate change', emails reveal !!! https:\/\/t.co\/1jf8SrDCA2"
+  },
+  {
+    "core_text":"ship made a voyage that would not have happened without global warming",
+    "n_tweets":4,
+    "label_counts":{
+      "Pro":3,
+      "News":1
+    },
+    "sample_text":"Ship made a voyage that would not have happened without global warming https:\/\/t.co\/UvbnslF9Ph https:\/\/t.co\/CYSu2r4Rmn"
+  },
+  {
+    "core_text":"630 of america s biggest companies are pleading with trump to give up his climate change denial",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "News":1
+    },
+    "sample_text":"630 of America's biggest companies are pleading with Trump to give up his climate change denial https:\/\/t.co\/CJyvdWMHKr"
+  },
+  {
+    "core_text":"a 200 yr old climate calamity can help understand today s global warming",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "News":1
+    },
+    "sample_text":"A 200-yr-old climate calamity can help understand today's global warming https:\/\/t.co\/9mLyenmMki"
+  },
+  {
+    "core_text":"want to fight climate change have fewer children",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "News":1
+    },
+    "sample_text":"Want to fight climate change? Have fewer children https:\/\/t.co\/ZLSGdCKBaq"
+  },
+  {
+    "core_text":"paris agreement 2015 art 2 aims to strengthen the global threat of climate change",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "Neutral":1
+    },
+    "sample_text":"RT @annemariayritys: 'Paris Agreement 2015\/Art.2: Aims to strengthen the global threat of climate change.' https:\/\/t.co\/nb9jer5Vrs..."
+  },
+  {
+    "core_text":"a scifi author explains why we won t solve global warming amreading",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "Neutral":1
+    },
+    "sample_text":"RT @AMZ0NE A SciFi author explains why we won't solve global warming. \u25b6https:\/\/t.co\/1xGOrTELas https:\/\/t.co\/UzwtdZ91HX #amreading"
+  },
+  {
+    "core_text":"a new study just blew a hole in one of the strongest arguments against global warming",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"RT @businessinsider: A new study just blew a hole in one of the strongest arguments against global warming https:\/\/t.co\/xqzcyUrcAe https:\/\/..."
+  },
+  {
+    "core_text":"this forest mural has already been washed away it was designed to send a chilling message about climate change",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"RT @CNN: This forest mural has already been washed away. It was designed to send a chilling message about climate change..."
+  },
+  {
+    "core_text":"we re about to kill a massive accidental experiment in reducing global warming",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "Neutral":1
+    },
+    "sample_text":"We're about to kill a massive, accidental experiment in reducing global warming https:\/\/t.co\/lCHg3Pu7Ek"
+  },
+  {
+    "core_text":"quitting un climate change body could be trump s quickest exit from paris deal",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Neutral":1
+    },
+    "sample_text":"Quitting UN climate change body could be Trump's quickest exit from Paris deal https:\/\/t.co\/eq1hLtJvPD https:\/\/t.co\/K2U4XMrhkx"
+  },
+  {
+    "core_text":"what does africa need to tackle climate change",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "News":1
+    },
+    "sample_text":"What does Africa need to tackle climate change? - https:\/\/t.co\/6aXWZ547ub https:\/\/t.co\/kg2Zr10HJQ"
+  },
+  {
+    "core_text":"modern agriculture cultivates climate change we must nurture biodiversity",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"Modern agriculture cultivates climate change - we must nurture biodiversity https:\/\/t.co\/qmwK5dKX31"
+  },
+  {
+    "core_text":"monster snowstorm in colorado forces postponement of climate change and global warming rally",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Anti":1
+    },
+    "sample_text":"RT @theblaze: Monster snowstorm in Colorado forces postponement of climate change & global warming rally https:\/\/t.co\/bxNjmu2cYS https:\/\/t...."
+  },
+  {
+    "core_text":"in trump s america climate change research is surely a waste of your money",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"RT @mashable: In Trump's America, climate change research is surely 'a waste of your money' https:\/\/t.co\/7iuced0ow0 https:\/\/t.co\/fwMjLz6yz2"
+  },
+  {
+    "core_text":"major tv networks spent just 50 minutes on climate change combined last year",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "News":1
+    },
+    "sample_text":"RT @Pat1066Patrick: Major TV networks spent just 50 minutes on climate change - combined - last year. https:\/\/t.co\/XEBHh2Q86Y"
+  },
+  {
+    "core_text":"investors worth 2 8 trillion are uniting against donald trump s climate change denial",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"Investors worth $2.8 trillion are uniting against Donald Trump's climate change denial https:\/\/t.co\/3L081xkoKE"
+  },
+  {
+    "core_text":"scientists explain apocalyptic effect of trump pulling out of the paris climate change agreement",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "News":1
+    },
+    "sample_text":"RT @IndyUSA: Scientists explain apocalyptic effect of Trump pulling out of the Paris climate change agreement..."
+  },
+  {
+    "core_text":"inside kenya s turkana region cattle climate change and oil",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"RT @leshumains: Inside Kenya's Turkana region: cattle, climate change, and oil https:\/\/t.co\/Ya4qgRPdjR https:\/\/t.co\/st1vSoaZVs"
+  },
+  {
+    "core_text":"if you re looking for good news about climate change this is about the best there is right now washington post",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "News":1
+    },
+    "sample_text":"If you're looking for good news about climate change, this is about the best there is right now - Washington Post https:\/\/t.co\/Mt8V1ksRZs"
+  },
+  {
+    "core_text":"i don t believe in climate change",
+    "n_tweets":3,
+    "label_counts":{
+      "Anti":2,
+      "Pro":1
+    },
+    "sample_text":"I don't believe in climate change' https:\/\/t.co\/Oh28ryMy8A"
+  },
+  {
+    "core_text":"does trump buy climate change",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Neutral":1
+    },
+    "sample_text":"Does Trump buy climate change? https:\/\/t.co\/hBNAHxdHEY"
+  },
+  {
+    "core_text":"exxon knew of climate change in 1981 email says but it funded deniers for 27 more years",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"RT @suzyji: Exxon knew of climate change in 1981, email says - but it funded deniers for 27 more years http:\/\/t.co\/Np4wWWHYmZ"
+  },
+  {
+    "core_text":"extreme weather strikes as global warming wreaks havoc on jet stream",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"Extreme weather strikes as global warming wreaks HAVOC on jet stream https:\/\/t.co\/vVdgM2HZvm https:\/\/t.co\/GSu6vEQQ5l"
+  },
+  {
+    "core_text":"don cherry says people who believe in climate change are cuckaloos",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Neutral":1
+    },
+    "sample_text":"Don Cherry says people who believe in climate change are 'cuckaloos' - https:\/\/t.co\/uz5ACU0ZVR https:\/\/t.co\/uOgoVUHNyi"
+  },
+  {
+    "core_text":"climate change researchers cancel expedition after climate change makes conditions too dangerous",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"RT @CBCNews: Climate change researchers cancel expedition after climate change makes conditions too dangerous..."
+  },
+  {
+    "core_text":"big data might be the missing puzzle piece in understanding climate change",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "News":1
+    },
+    "sample_text":"Big data might be the missing puzzle piece in understanding climate change https:\/\/t.co\/DXsa4oCBIh"
+  },
+  {
+    "core_text":"half the world s species failing to cope with global warming as earth races towards its sixth mass extinction",
+    "n_tweets":3,
+    "label_counts":{
+      "Pro":2,
+      "News":1
+    },
+    "sample_text":"Half the world's species failing to cope with global warming as Earth races towards its sixth mass extinction https:\/\/t.co\/vRdGortUVF"
+  },
+  {
+    "core_text":"on the climate change frontline the disappearing fishing villages of bangladesh globalwarning",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"RT @guardiannews: On the climate change frontline: the disappearing fishing villages of Bangladesh #GlobalWarning https:\/\/t.co\/6P0GpApGl0"
+  },
+  {
+    "core_text":"the fight against climate change four cities leading the way in the trump era",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"RT @guardian: The fight against climate change: four cities leading the way in the Trump era https:\/\/t.co\/144venn9cp"
+  },
+  {
+    "core_text":"one of the most famous global warming scientists says climate change is becoming more extreme",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"RT @Independent: One of the most famous global warming scientists says climate change is becoming more extreme https:\/\/t.co\/pgan5jECvs"
+  },
+  {
+    "core_text":"realdonaldtrump vows to cancel billions in climate change funds to un adds i m an environmentalist",
+    "n_tweets":3,
+    "label_counts":{
+      "News":2,
+      "Pro":1
+    },
+    "sample_text":"RT @ABCPolitics: .@realDonaldTrump vows to cancel 'billions' in climate change funds to UN, adds 'I'm an environmentalist' https:\/\/t.co\/P1H..."
+  },
+  {
+    "core_text":"a slightly softer tone on climate change from a trump official at the united nations climate talks in bonn",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "News":1
+    },
+    "sample_text":"A (slightly) softer tone on climate change from a Trump official at the United Nations climate talks in Bonn https:\/\/t.co\/MAySnO2Kx6"
+  },
+  {
+    "core_text":"a cat in hell s chance why we re losing the battle to keep global warming below 2c",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"'A cat in hell's chance' - why we're losing the battle to keep global warming below 2C https:\/\/t.co\/19j9Ok9THo"
+  },
+  {
+    "core_text":"media falsely spins trump s nyt climate comments trump cited climategate restated skepticism of global warming",
+    "n_tweets":2,
+    "label_counts":{
+      "Anti":1,
+      "Neutral":1
+    },
+    "sample_text":"RT @ReaganTMan: Media falsely spins Trump's NYT climate comments - #Trump cited Climategate, restated skepticism of 'global warming' https:..."
+  },
+  {
+    "core_text":"michael bloomberg and mark carney how to make a profit from defeating climate change opinion the guardian",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @bencaldecott: Michael Bloomberg and Mark Carney: How to make a profit from defeating climate change | Opinion | The Guardian https:\/\/t...."
+  },
+  {
+    "core_text":"in 4 days the most ambitious climate change agreement in history enters into force have you read parisagreement",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "Pro":1
+    },
+    "sample_text":"RT @COP22: In 4 days the most ambitious climate change agreement in history enters into force. Have you read #ParisAgreement?..."
+  },
+  {
+    "core_text":"if the website goes dark years of work we have done on climate change will disappear says anonymous epa staffer",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"If the website goes dark, years of work we have done on climate change will disappear' says anonymous EPA staffer https:\/\/t.co\/B7U0XHd4VF"
+  },
+  {
+    "core_text":"how climate change weakens coral immune systems",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"RT @WorldfNature: How climate change weakens coral 'immune systems' - https:\/\/t.co\/Tkl2muOQ1K https:\/\/t.co\/GLE22j15oi https:\/\/t.co\/AUCF8h0z..."
+  },
+  {
+    "core_text":"meet the woman using photography to tackle climate change the independent",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"RT @WorldfNature: Meet the woman using photography to tackle climate change - The Independent https:\/\/t.co\/M7g3ASC0py"
+  },
+  {
+    "core_text":"look what global warming has done",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "Pro":1
+    },
+    "sample_text":"RT @SoloChills: Look what global warming has done https:\/\/t.co\/4g1Wc1QEoH"
+  },
+  {
+    "core_text":"majority of alaskans believe climate change is happening according to a yale report check out the interactive map",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Neutral":1
+    },
+    "sample_text":"Majority of Alaskans believe climate change is happening, according to a Yale report. Check out the interactive map... https:\/\/t.co\/gjbQqLmj4V"
+  },
+  {
+    "core_text":"how comics can help us talk about climate change via grist",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"How comics can help us talk about climate change https:\/\/t.co\/HVBhNQ25Zm via @grist"
+  },
+  {
+    "core_text":"it s freezing and snowing in new york we need global warming",
+    "n_tweets":2,
+    "label_counts":{
+      "Anti":1,
+      "Neutral":1
+    },
+    "sample_text":"RT @realDonaldTrump: It's freezing and snowing in New York--we need global warming!"
+  },
+  {
+    "core_text":"coral bleaching caused by global warming is a major threat to the habitat of hawksbills",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"Coral bleaching caused by global warming is a major threat to the habitat of hawksbills https:\/\/t.co\/KSQyP7KHAo https:\/\/t.co\/U1FIy3A394"
+  },
+  {
+    "core_text":"co2 is the gas of life trump environmental nominee exposed as bizarre climate change conspiracy theorist",
+    "n_tweets":2,
+    "label_counts":{
+      "Anti":1,
+      "Pro":1
+    },
+    "sample_text":"RT @ZaibatsuNews: 'CO2 is the gas of life!' Trump environmental nominee exposed as bizarre climate change conspiracy theorist https:\/\/t.co\/..."
+  },
+  {
+    "core_text":"bombshell climate change study could totally dismantle the claim humans are causing global warming",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Anti":1
+    },
+    "sample_text":"'Bombshell' climate-change study could totally dismantle the claim humans are causing global warming https:\/\/t.co\/5yM3wP3qrm"
+  },
+  {
+    "core_text":"climate change impact video 133 charles uganda",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "Neutral":1
+    },
+    "sample_text":"climate change impact video, 133 Charles, Uganda https:\/\/t.co\/dC9UUkfgPl ..."
+  },
+  {
+    "core_text":"an inconvenient sequel truth to power review another climate change lesson from al gore",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"An Inconvenient Sequel: Truth to Power review - another climate change lesson from Al Gore https:\/\/t.co\/Owo2b3XVQ4 https:\/\/t.co\/CMwaLCsKBv"
+  },
+  {
+    "core_text":"america s top weather scientists offer to set trump straight on climate change",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"https:\/\/t.co\/VEii62OFDB America's top weather scientists offer to set Trump straight on climate change"
+  },
+  {
+    "core_text":"all i wanna do is gunshot gunshot gunshot gunshot click cash register noise and talk climate change",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "Neutral":1
+    },
+    "sample_text":"RT @Bill_Nye_Tho: all i wanna do is *gunshot* *gunshot* *gunshot* *gunshot* *click* *cash register noise* and talk climate change"
+  },
+  {
+    "core_text":"biogas addresses climate change benefits rural economy and tackles environmental challenges like waste management",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @IRENA: Biogas-addresses climate change, benefits rural economy & tackles environmental challenges like waste management https:\/\/t.co\/iH..."
+  },
+  {
+    "core_text":"al gore fights climate change with an inconvenient sequel",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @inhabitat: Al Gore fights climate change with 'An Inconvenient Sequel' https:\/\/t.co\/hQLiYQ5voV https:\/\/t.co\/eUGvEGnQX2"
+  },
+  {
+    "core_text":"epa chief still doesn t think humans are the primary cause of climate change via huffpostpol",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"RT @RobertKennedyJr: EPA chief still doesn't think humans are the primary cause of climate change https:\/\/t.co\/7r8r0OpYol via @HuffPostPol"
+  },
+  {
+    "core_text":"donald trump s latest word salad on climate change is something to behold via motherjones",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @DavidCornDC: Donald Trump's latest word salad on climate change is something to behold https:\/\/t.co\/2lq2k8IIWf via @MotherJones"
+  },
+  {
+    "core_text":"florent hauchard explored different elements of climate change and combined them together using photoshop",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "Pro":1
+    },
+    "sample_text":"Florent Hauchard explored different elements of climate change and combined them together using #Photoshop:... https:\/\/t.co\/qgDbApw14Z"
+  },
+  {
+    "core_text":"findings may help scientists understand how much carbon dioxide can be released while still limiting global warming",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"#Findings may help scientists understand how much carbon dioxide can be released while still limiting global warming https:\/\/t.co\/YH4RLIqx3K"
+  },
+  {
+    "core_text":"halt global warming systan",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "Pro":1
+    },
+    "sample_text":"halt global warming:\u5730\u7403\u6e29\u6696\u5316\u3092\u6b62\u3081\u308b #systan"
+  },
+  {
+    "core_text":"here s what optimistic liberals get wrong about trump and climate change",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @voxdotcom: Here's what optimistic liberals get wrong about Trump and climate change https:\/\/t.co\/2qlf9jwfaC"
+  },
+  {
+    "core_text":"how climate change and population growth threaten egypt s ancient treasures",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @ibrahimthiaw: 'How climate change and population growth threaten Egypt's ancient treasures' https:\/\/t.co\/rNV7zWeDX5"
+  },
+  {
+    "core_text":"more people than ever are worried about climate change",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @climateprogress: More people than ever are worried about climate change https:\/\/t.co\/ZT0PEa4FYL https:\/\/t.co\/GG8rAQLIqW"
+  },
+  {
+    "core_text":"the doomsday vault protecting the world s seeds from catastrophe just flooded due to global warming",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"The doomsday vault, protecting the world's seeds from catastrophe, just flooded due to global warming."
+  },
+  {
+    "core_text":"study worst case global warming scenarios not credible",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "Anti":1
+    },
+    "sample_text":"RT @slone: STUDY: Worst-case 'global warming' scenarios NOT credible https:\/\/t.co\/EGWIhvGc35"
+  },
+  {
+    "core_text":"ten of the ugliest animals threatened by climate change",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"Ten of the ugliest animals threatened by climate change https:\/\/t.co\/qLaa6R4olI https:\/\/t.co\/1kyKXfksJg"
+  },
+  {
+    "core_text":"researchers were all set to study the effects of climate change in the arctic then climate change got in the way",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @WIRED: Researchers were all set to study the effects of climate change in the arctic. Then climate change got in the way https:\/\/t.co\/g..."
+  },
+  {
+    "core_text":"religion and roots of climate change denial updraft minnesota public radio news",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"Religion and roots of climate change denial? | Updraft | Minnesota Public Radio News https:\/\/t.co\/vbLa3lmNRk"
+  },
+  {
+    "core_text":"scientists say these 9 cities are likely to escape major climate change threats can you guess where they are",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"RT @EnvDefenseFund: Scientists say these 9 cities are likely to escape major climate change threats. Can you guess where they are? https:\/\/..."
+  },
+  {
+    "core_text":"on front line of climate change as maldives fights rising seas",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"On front line of climate change as Maldives fights rising seas https:\/\/t.co\/8BeVUkA3WM https:\/\/t.co\/iTdDraRLw6"
+  },
+  {
+    "core_text":"one of the paradoxes of climate change is that the world s poorest and most vulnerable people who contribute almost nothi",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "Pro":1
+    },
+    "sample_text":"RT @nytclimate: One of the paradoxes of climate change is that the world's poorest and most vulnerable people - who contribute almost nothi..."
+  },
+  {
+    "core_text":"one of the paradoxes of climate change is that the world s poorest and most vulnerable people who contribute almost no",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "Neutral":1
+    },
+    "sample_text":"RT @narcissastre: \"One of the paradoxes of climate change is that the world's poorest and most vulnerable people - who contribute almost no..."
+  },
+  {
+    "core_text":"one of the most troubling ideas about climate change just found new evidence in its favor the washington post",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":">> One of the most troubling ideas about climate change just found new evidence in its favor - The Washington Post https:\/\/t.co\/62RjnwgJPE"
+  },
+  {
+    "core_text":"overfishing could be the next problem for climate change via salon",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"Overfishing could be the next problem for climate change https:\/\/t.co\/HkZf5rpPT3 via @Salon"
+  },
+  {
+    "core_text":"percentage of republicans who believe in global warming 48 who believe in demonic possession 68 harpersindex jan 13",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "Pro":1
+    },
+    "sample_text":"Percentage of Republicans who believe in global warming : 48 Who believe in demonic possession : 68 #HarpersIndex (Jan. '13)"
+  },
+  {
+    "core_text":"pbs is the only network reporting on climate change trump wants to cut it dana nuccitelli",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"@PBS is the only network reporting on climate change. Trump wants to cut it | Dana Nuccitelli https:\/\/t.co\/RzT6IKGpLN"
+  },
+  {
+    "core_text":"playwright trump administration s willful denial of climate change and its attempts to silence art are related",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"RT @CNN: Playwright: Trump administration's willful denial of climate change and its attempts to silence art are related..."
+  },
+  {
+    "core_text":"population growth and climate change explained by hans rosling",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "Pro":1
+    },
+    "sample_text":"Population growth and climate change explained by Hans Rosling... https:\/\/t.co\/2b5olZS3aD"
+  },
+  {
+    "core_text":"the major us tv networks covered climate change for a grand total of 50 minutes last year combined",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"RT @qz: The major US TV networks covered climate change for a grand total of 50 minutes last year-combined https:\/\/t.co\/jUMa1P0CDt"
+  },
+  {
+    "core_text":"top russian scientist fear a deep temperature drop not global warming via psi_intl",
+    "n_tweets":2,
+    "label_counts":{
+      "Anti":1,
+      "News":1
+    },
+    "sample_text":"RT @Carbongate: Top Russian Scientist: 'fear a deep temperature drop - not global warming' https:\/\/t.co\/zqgkOQfYZg via @PSI_Intl"
+  },
+  {
+    "core_text":"the one number that shows why climate change is making hurricane season worse",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"RT @JandeGoei: The one number that shows why climate change is making hurricane season worse https:\/\/t.co\/H8k52LFfeM"
+  },
+  {
+    "core_text":"these experts say we have until 2020 to get climate change under control and they re the optimists",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @washingtonpost: These experts say we have until 2020 to get climate change under control. And they're the optimists https:\/\/t.co\/iNDMW9..."
+  },
+  {
+    "core_text":"the national energy policy grantham research institute on climate change and the environment",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Neutral":1
+    },
+    "sample_text":"RT @HaveNoLeader: The National Energy Policy | Grantham Research Institute on climate change and the environment https:\/\/t.co\/sGx5g8AjHx"
+  },
+  {
+    "core_text":"they ll tell you theyre doing it to save you from global warming theyre lying opchemtrails",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "Anti":1
+    },
+    "sample_text":"RT @Uniocracy: They'll tell you theyre doing it to save you from global warming. Theyre lying https:\/\/t.co\/PRFpiM7pyj #OpChemtrails"
+  },
+  {
+    "core_text":"trump s budget envisions a us government that barely deals with climate change at all",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @voxdotcom: Trump's budget envisions a US government that barely deals with climate change at all https:\/\/t.co\/kZQrlrakpA"
+  },
+  {
+    "core_text":"trump s new head of epa transition said global warming is nothing to worry about by kileykroh",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "News":1
+    },
+    "sample_text":"\"Trump's new head of EPA transition said global warming is 'nothing to worry about'\" by @kileykroh https:\/\/t.co\/gOAlCJ7Y9Q"
+  },
+  {
+    "core_text":"weather channel co founder who slammed climate change dies",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Neutral":1
+    },
+    "sample_text":"RT @ARedPillReport: WEATHER CHANNEL co-founder who slammed 'climate change' dies... https:\/\/t.co\/ulT1uaGjJJ"
+  },
+  {
+    "core_text":"we may have even less time to stop global warming than we thought",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "News":1
+    },
+    "sample_text":"We may have even less time to stop global warming than we thought https:\/\/t.co\/IMQRGKgOlq"
+  },
+  {
+    "core_text":"what the world thinks about climate change in 7 charts",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "News":1
+    },
+    "sample_text":"RT @iitmweb: What the world thinks about climate change in 7 charts https:\/\/t.co\/zo51yvxdtL https:\/\/t.co\/zAdO4ML3iv"
+  },
+  {
+    "core_text":"what climate change",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "Neutral":1
+    },
+    "sample_text":"RT @MatthewACherry: What climate change? https:\/\/t.co\/QC0yIrbVpo"
+  },
+  {
+    "core_text":"when insurance and investors meet climate change in davos axa thomasbuberl",
+    "n_tweets":2,
+    "label_counts":{
+      "Pro":1,
+      "Neutral":1
+    },
+    "sample_text":"When insurance and investors meet climate change in Davos @AXA @thomasbuberl https:\/\/t.co\/Rjoj5ZODtB"
+  },
+  {
+    "core_text":"where the hell is global warming when you need it",
+    "n_tweets":2,
+    "label_counts":{
+      "Neutral":1,
+      "Anti":1
+    },
+    "sample_text":"RT @realDonaldTrump: Where the hell is global warming when you need it?"
+  },
+  {
+    "core_text":"with their livelihoods vulnerable farmers demand the coalition government does more on climate change",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @PoliticsFairfax: With their livelihoods vulnerable, farmers demand the Coalition government does more on climate change https:\/\/t.co\/eV..."
+  },
+  {
+    "core_text":"without action on climate change say goodbye to polar bears",
+    "n_tweets":2,
+    "label_counts":{
+      "News":1,
+      "Pro":1
+    },
+    "sample_text":"RT @washingtonpost: Without action on climate change, say goodbye to polar bears https:\/\/t.co\/2skrIj2eTF"
+  }
+]

@@ -10,7 +10,7 @@ Welcome to my internship project repository at **Brainwave Matrix Solutions**. T
 Brainwave_Matrix_Intern/
 │
 ├── task1/       # AI-powered sales analytics pipeline
-├── task2/       # Climate change sentiment analysis via NLP
+├── Task2/       # Climate change sentiment analysis v2 + Cloudflare Pages web app
 └── README.md    # Main overview (this file)
 ```
 
@@ -35,9 +35,9 @@ Brainwave_Matrix_Intern/
 
 ### 🔹 [Task 2: Climate Change Sentiment Analysis](./Task2)
 
-* Analyzed over 43,000 tweets on climate change.
-* Applied both classical (XGBoost) and transformer-based (BERT) models.
-* Key insights extracted using NLP and temporal analytics.
+* 4-class sentiment classification across 43,943 climate change tweets (2015–2018).
+* Reproducible Python pipeline with portable model exports (`linear_tfidf.json`, `xgb_model.ubj`, `lgbm_model.txt`), GPU fine-tuning script, and test suite.
+* Interactive static web app in [`Task2/web/`](./Task2/web) configured for Cloudflare Pages.
 
 > 📄 Read the full documentation [here](./Task2/readme.md)
 

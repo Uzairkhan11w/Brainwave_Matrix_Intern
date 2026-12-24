@@ -1,0 +1,307 @@
+{
+  "raw_csv_sha256": "71ea93776e3c41ce960b371f912626f8e42c05a8e5213d611c6df2188db9a98d",
+  "raw_rows": 43943,
+  "dedup_rows": 38180,
+  "duplicates_collapsed": 5763,
+  "duplicate_pct": 13.11,
+  "exact_raw_duplicates": 2910,
+  "conflicting_core_groups": 138,
+  "date_range": {
+    "min_utc": "2015-04-27T10:16:24.190000+00:00",
+    "max_utc": "2018-02-22T15:53:00.635000+00:00"
+  },
+  "data_quality_issues": {
+    "retweets": 24815,
+    "retweet_pct": 56.47,
+    "with_urls": 24991,
+    "url_pct": 56.87,
+    "with_mojibake": 8747,
+    "mojibake_pct": 19.91,
+    "with_corrupt_apostrophe_q": 1996,
+    "with_html_entities": 2308,
+    "estimated_non_english_pct": 2.07,
+    "non_english_sample_checked": 1500
+  },
+  "split_leakage_audit": {
+    "random_split_test_size": 8789,
+    "random_split_leaked_rows": 1422,
+    "random_split_leakage_pct": 16.18,
+    "group_split_test_size": 8789,
+    "group_split_leaked_rows": 0,
+    "group_split_leakage_pct": 0.0
+  },
+  "raw_class_counts": {
+    "Anti": 3990,
+    "Neutral": 7715,
+    "Pro": 22962,
+    "News": 9276
+  },
+  "dedup_class_counts": {
+    "Anti": 3758,
+    "Neutral": 7308,
+    "Pro": 19530,
+    "News": 7584
+  },
+  "imbalance_ratio_pro_to_anti_raw": 5.75,
+  "imbalance_ratio_pro_to_anti_dedup": 5.2,
+  "retweet_rate_by_class": {
+    "Anti": 0.5103,
+    "Neutral": 0.4411,
+    "Pro": 0.6273,
+    "News": 0.5361
+  },
+  "url_rate_by_class": {
+    "Anti": 0.4627,
+    "Neutral": 0.4066,
+    "Pro": 0.5092,
+    "News": 0.8965
+  },
+  "lexical_reality_check": {
+    "hoax": {
+      "total": 1041,
+      "counts": {
+        "Anti": 181,
+        "Neutral": 122,
+        "Pro": 651,
+        "News": 87
+      }
+    },
+    "scam": {
+      "total": 140,
+      "counts": {
+        "Anti": 128,
+        "Neutral": 2,
+        "Pro": 8,
+        "News": 2
+      }
+    },
+    "fake science": {
+      "total": 9,
+      "counts": {
+        "Anti": 8,
+        "Neutral": 0,
+        "Pro": 1,
+        "News": 0
+      }
+    },
+    "renewable": {
+      "total": 93,
+      "counts": {
+        "Anti": 2,
+        "Neutral": 8,
+        "Pro": 63,
+        "News": 20
+      }
+    },
+    "sustainable": {
+      "total": 64,
+      "counts": {
+        "Anti": 0,
+        "Neutral": 2,
+        "Pro": 59,
+        "News": 3
+      }
+    },
+    "emissions": {
+      "total": 223,
+      "counts": {
+        "Anti": 10,
+        "Neutral": 23,
+        "Pro": 146,
+        "News": 44
+      }
+    },
+    "carbon": {
+      "total": 569,
+      "counts": {
+        "Anti": 50,
+        "Neutral": 46,
+        "Pro": 289,
+        "News": 184
+      }
+    }
+  },
+  "top_conflicts": [
+    {
+      "core_text": "the concept of global warming was created by and for the chinese in order to make u s manufacturing non competiti",
+      "n_tweets": 83,
+      "label_counts": {
+        "Pro": 81,
+        "Anti": 2
+      },
+      "sample_text": "RT @BernieSanders: 'The concept of global warming was created by and for the Chinese in order to make U.S. manufacturing non-competiti..."
+    },
+    {
+      "core_text": "in the new new world china lectures the united states about climate change and the importance of cooperation betwe",
+      "n_tweets": 31,
+      "label_counts": {
+        "Pro": 30,
+        "Neutral": 1
+      },
+      "sample_text": "RT @AssaadRazzouk: In the new new world, China lectures the United States about climate change and the importance of cooperation betwe..."
+    },
+    {
+      "core_text": "global warming",
+      "n_tweets": 16,
+      "label_counts": {
+        "Neutral": 13,
+        "Pro": 2,
+        "Anti": 1
+      },
+      "sample_text": "RT @Thaiherbs: ภาพนี้สื่อเรื่อง Global warming หรือปัญหาโลกร้อนได้น่ารักมาก #สงสารน้องหมี http://t.co/Bq0cKH2pqw"
+    },
+    {
+      "core_text": "nobel prize winning scientist declares global warming fake news i agree with pres trump absolutely",
+      "n_tweets": 13,
+      "label_counts": {
+        "News": 12,
+        "Anti": 1
+      },
+      "sample_text": "Nobel Prize-winning scientist declares global warming 'fake news': 'I agree with Pres. Trump, absolutely'... https://t.co/He8VxeuIU6"
+    },
+    {
+      "core_text": "epa head scott pruitt denies that carbon dioxide causes global warming",
+      "n_tweets": 11,
+      "label_counts": {
+        "News": 10,
+        "Pro": 1
+      },
+      "sample_text": "EPA head Scott Pruitt denies that carbon dioxide causes global warming https://t.co/kY7njEZK5L"
+    },
+    {
+      "core_text": "climate change",
+      "n_tweets": 10,
+      "label_counts": {
+        "Neutral": 7,
+        "Pro": 3
+      },
+      "sample_text": "Climate change.... https://t.co/RTfd86D3BB"
+    },
+    {
+      "core_text": "please stop global warming",
+      "n_tweets": 10,
+      "label_counts": {
+        "Pro": 9,
+        "Neutral": 1
+      },
+      "sample_text": "RT @BBAnimals: please stop global warming... ' ' http://t.co/9TUKr2faQP"
+    },
+    {
+      "core_text": "a million bottles a minute world s plastic binge as dangerous as climate change",
+      "n_tweets": 9,
+      "label_counts": {
+        "News": 7,
+        "Pro": 2
+      },
+      "sample_text": "RT @guardian: A million bottles a minute: world's plastic binge 'as dangerous as climate change' https://t.co/IAxFDX6tFy"
+    },
+    {
+      "core_text": "the taiwan government should apologize to the whole world making air pollution caused the global warming",
+      "n_tweets": 8,
+      "label_counts": {
+        "Pro": 7,
+        "Neutral": 1
+      },
+      "sample_text": "❤The Taiwan government should apologize to the whole world, making air pollution caused the global warming. https://t.co/qzuFsmnyYY"
+    },
+    {
+      "core_text": "the mercers trump s billionaire megadonors ramp up climate change denial funding via huffpostpol",
+      "n_tweets": 8,
+      "label_counts": {
+        "Pro": 5,
+        "News": 3
+      },
+      "sample_text": "The Mercers, Trump's billionaire megadonors, ramp up climate change denial funding https://t.co/qrckJ3ET0d via @HuffPostPol"
+    },
+    {
+      "core_text": "trump begins tearing up obama s years of progress on tackling climate change",
+      "n_tweets": 8,
+      "label_counts": {
+        "News": 7,
+        "Pro": 1
+      },
+      "sample_text": "RT @guardianeco: Trump begins tearing up Obama's years of progress on tackling climate change https://t.co/uzbReIv351"
+    },
+    {
+      "core_text": "this is what climate change looks like",
+      "n_tweets": 6,
+      "label_counts": {
+        "Pro": 5,
+        "Neutral": 1
+      },
+      "sample_text": "This is what climate change looks like https://t.co/4EY1mo29qX"
+    },
+    {
+      "core_text": "the white house calls climate change research a waste actually it s required by law",
+      "n_tweets": 6,
+      "label_counts": {
+        "Pro": 4,
+        "News": 2
+      },
+      "sample_text": "The White House calls climate change research a 'waste.' Actually, it's required by law https://t.co/2IzNL1juGH"
+    },
+    {
+      "core_text": "oklahoma hits 100 in the dead of winter because climate change is real by nexusmedianews",
+      "n_tweets": 6,
+      "label_counts": {
+        "Pro": 4,
+        "News": 2
+      },
+      "sample_text": "\"Oklahoma hits 100 ° in the dead of winter, because climate change is real\" by @NexusMediaNews https://t.co/qe0bUUX3Y7"
+    },
+    {
+      "core_text": "national geographic asked photographers to show the impact of climate change here s what they shot",
+      "n_tweets": 6,
+      "label_counts": {
+        "News": 4,
+        "Pro": 2
+      },
+      "sample_text": "RT @DavidGrann: National Geographic asked photographers to show the impact of climate change, here's what they shot https://t.co/ZtqmoA6Mvy"
+    },
+    {
+      "core_text": "methane serves as an environmental wildcard in climate change risk assessments the arctic institute",
+      "n_tweets": 6,
+      "label_counts": {
+        "Pro": 5,
+        "News": 1
+      },
+      "sample_text": "Methane serves as an environmental ́wildcard ́ in climate change risk assessments'. -The Arctic Institute... https://t.co/HGhxbJo5P5"
+    },
+    {
+      "core_text": "federal scientist cooked climate change books ahead of obama presentation whistle blower charges",
+      "n_tweets": 6,
+      "label_counts": {
+        "News": 5,
+        "Anti": 1
+      },
+      "sample_text": "RT @FoxNews: Federal scientist cooked climate change books ahead of Obama presentation, whistle blower charges https://t.co/gZcWlk2XFs"
+    },
+    {
+      "core_text": "brace yourself for a bitterly cold winter as climate change shifts the polar vortex",
+      "n_tweets": 6,
+      "label_counts": {
+        "News": 4,
+        "Pro": 2
+      },
+      "sample_text": "RT @climateprogress: Brace yourself for a bitterly cold winter, as climate change shifts the polar vortex: https://t.co/AzExUHPNIL https://..."
+    },
+    {
+      "core_text": "the seven megatrends that could beat global warming there is reason for hope",
+      "n_tweets": 6,
+      "label_counts": {
+        "Pro": 3,
+        "News": 3
+      },
+      "sample_text": "RT @guardian: The seven megatrends that could beat global warming: 'There is reason for hope' https://t.co/9BZMFfJzej"
+    },
+    {
+      "core_text": "trump has selected myron ebell a climate change and global warming skeptic to lead the epa transition team",
+      "n_tweets": 6,
+      "label_counts": {
+        "Neutral": 5,
+        "Pro": 1
+      },
+      "sample_text": "RT @JeffreyGuterman: #Trump has selected Myron Ebell, a climate change and global warming skeptic, to lead the @EPA transition team...."
+    }
+  ]
+}
