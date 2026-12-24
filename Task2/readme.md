@@ -9,13 +9,13 @@
 
 <p>
   <a href="https://huggingface.co/uzrkhn/climate-sentiment-roberta">
-    <img src="https://img.shields.io/badge/Hugging_Face-uzrkhn%2Fclimate--sentiment--roberta-111318?style=flat-square" alt="Hugging Face Model" />
+    <img src="https://img.shields.io/badge/Hugging_Face-uzrkhn%2Fclimate--sentiment--roberta-f59e0b?style=flat-square&labelColor=92400e&logo=huggingface&logoColor=white" alt="Hugging Face Model" />
   </a>
-  <img src="https://img.shields.io/badge/RoBERTa_Accuracy-77.41%25-15803d?style=flat-square" alt="RoBERTa Accuracy 77.41%" />
-  <img src="https://img.shields.io/badge/Macro--F1-73.67%25-1d4ed8?style=flat-square" alt="Macro-F1 73.67%" />
-  <img src="https://img.shields.io/badge/Browser_Engine-Transformers.js_v4-374151?style=flat-square" alt="Transformers.js v4" />
-  <img src="https://img.shields.io/badge/Hosting-Cloudflare_Pages-374151?style=flat-square" alt="Cloudflare Pages" />
-  <img src="https://img.shields.io/badge/Tests-10%2F10_passing-15803d?style=flat-square" alt="Tests 10/10 passing" />
+  <img src="https://img.shields.io/badge/RoBERTa_Accuracy-77.41%25-16a34a?style=flat-square&labelColor=14532d&logo=pytorch&logoColor=white" alt="RoBERTa Accuracy 77.41%" />
+  <img src="https://img.shields.io/badge/Macro--F1-73.67%25-2563eb?style=flat-square&labelColor=1e3a8a&logo=scikitlearn&logoColor=white" alt="Macro-F1 73.67%" />
+  <img src="https://img.shields.io/badge/Browser_Engine-Transformers.js_v4-0d9488?style=flat-square&labelColor=134e4a&logo=onnx&logoColor=white" alt="Transformers.js v4" />
+  <img src="https://img.shields.io/badge/Hosting-Cloudflare_Pages-f97316?style=flat-square&labelColor=7c2d12&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages" />
+  <img src="https://img.shields.io/badge/Tests-10%2F10_passing-10b981?style=flat-square&labelColor=064e3b&logo=pytest&logoColor=white" alt="Tests 10/10 passing" />
 </p>
 
 <p>
