@@ -1,8 +1,17 @@
-2025-04-20 14:52:22,098 INFO:Pipeline started
-2025-04-20 14:52:25,801 INFO:Data loaded with shape: (5681, 11)
-2025-04-20 14:53:46,005 INFO:Pipeline started
-2025-04-20 14:53:48,339 INFO:Data loaded with shape: (5681, 11)
-2025-04-20 14:53:48,497 INFO:Preprocessing completed
-2025-04-20 15:11:02,368 INFO:Pipeline started
-2025-04-20 15:11:03,346 INFO:Data loaded with shape: (5681, 11)
-2025-04-20 15:11:03,457 INFO:Preprocessing completed
+2026-12-26 19:19:40,899 | INFO | Pipeline started
+2026-12-26 19:19:41,482 | INFO | Prepared train (8523 rows) and test (5681 rows)
+2026-12-26 19:19:52,151 | INFO | Modeling complete | Best=Ridge (Outlet x MRP) | RMSE=1075.25 | R2=0.6029
+2026-12-26 19:19:55,804 | INFO | Saved 6 figures to /home/antigravity/Uzairkhan11w/Brainwave_Matrix_Intern/task1/reports/eda_plots
+2026-12-26 19:19:56,598 | INFO | Saved PDF report to /home/antigravity/Uzairkhan11w/Brainwave_Matrix_Intern/task1/reports/sales_analysis_report.pdf
+2026-12-26 19:19:56,598 | INFO | Pipeline completed successfully
+2026-12-26 19:23:55,800 | INFO | Pipeline started
+2026-12-26 19:23:56,390 | INFO | Prepared train (8523 rows) and test (5681 rows)
+2026-12-26 19:24:06,735 | INFO | Modeling complete | Best=Ridge (Outlet x MRP) | RMSE=1075.25 | R2=0.6029
+2026-12-26 19:24:06,803 | INFO | Saved PDF report to /home/antigravity/Uzairkhan11w/Brainwave_Matrix_Intern/task1/reports/sales_analysis_report.pdf
+2026-12-26 19:24:06,803 | INFO | Pipeline completed successfully
+2026-12-26 19:25:18,422 | INFO | Pipeline started
+2026-12-26 19:25:19,012 | INFO | Prepared train (8523 rows) and test (5681 rows)
+2026-12-26 19:25:29,523 | INFO | Modeling complete | Best=Ridge (Outlet x MRP) | RMSE=1075.25 | R2=0.6029
+2026-12-26 19:25:33,329 | INFO | Saved 6 figures to /home/antigravity/Uzairkhan11w/Brainwave_Matrix_Intern/task1/reports/eda_plots
+2026-12-26 19:25:33,988 | INFO | Saved PDF report to /home/antigravity/Uzairkhan11w/Brainwave_Matrix_Intern/task1/reports/sales_analysis_report.pdf
+2026-12-26 19:25:33,988 | INFO | Pipeline completed successfully

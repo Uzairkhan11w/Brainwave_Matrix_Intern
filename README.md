@@ -9,7 +9,7 @@ Welcome to my internship project repository at **Brainwave Matrix Solutions**. T
 ```
 Brainwave_Matrix_Intern/
 │
-├── task1/       # AI-powered sales analytics pipeline
+├── task1/       # Retail sales analytics, forecasting pipeline & static web app
 ├── Task2/       # Climate change sentiment analysis v2 + Cloudflare Pages web app
 └── README.md    # Main overview (this file)
 ```
@@ -18,16 +18,11 @@ Brainwave_Matrix_Intern/
 
 ## 📌 Tasks Overview
 
-### 🔹 [Task 1: AI-Powered Sales Analytics Pipeline](./task1)
+### 🔹 [Task 1: Retail Sales & Shelf Analytics](./task1)
 
-* Developed an end-to-end data analytics pipeline for commercial retail.
-* Key components:
-
-  * Data preprocessing
-  * Exploratory Data Analysis (EDA)
-  * ML modeling (Random Forest, XGBoost)
-  * Explainability with SHAP
-  * Automated PDF report generation
+* Sales performance, pricing-tier analysis, and demand forecasting across **14,204** retail records (`8,523` train / `5,681` holdout), `10` outlets, and `1,559` products.
+* Reproducible Python pipeline with 5-fold CV benchmarking (`Ridge (Outlet × MRP)` `R² = 0.603`, `RMSE = 1,075.2`), SHAP feature attribution, and an automated 4-page PDF report.
+* Interactive static web app in [`task1/web/`](./task1/web) with store comparison, catalog filtering, live sales estimator, and client-side batch CSV forecasting.
 
 > 📄 Read the full documentation [here](./task1/README.md)
 

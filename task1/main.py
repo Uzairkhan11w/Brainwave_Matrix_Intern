@@ -1,37 +1,15 @@
-import logging
-from src.preprocessing import preprocess_data
-from src.eda import generate_eda_plots
-from src.modeling import train_models
-from src.reporting import create_pdf_report
-import pandas as pd
+"""Entrypoint for running the Retail Sales & Shelf Analytics pipeline."""
 
-def setup_logging():
-    logging.basicConfig(
-        filename='logs/pipeline.log',
-        level=logging.INFO,
-        format='%(asctime)s %(levelname)s:%(message)s'
-    )
+from __future__ import annotations
 
-def main():
-    setup_logging()
-    logging.info("Pipeline started")
+import sys
+from pathlib import Path
 
-    df = pd.read_excel("data/dataanalysis.xlsx")
-    logging.info(f"Data loaded with shape: {df.shape}")
+SCRIPTS_DIR = Path(__file__).resolve().parent / "scripts"
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
 
-    df_clean = preprocess_data(df)
-    logging.info("Preprocessing completed")
-
-    generate_eda_plots(df_clean)
-    logging.info("EDA plots generated")
-
-    rf, xgb = train_models(df_clean, target_column='MRP')
-    logging.info("Modeling completed")
-
-    create_pdf_report()
-    logging.info("PDF report generated")
-
-    logging.info("Pipeline finished successfully")
+from run_pipeline import main
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

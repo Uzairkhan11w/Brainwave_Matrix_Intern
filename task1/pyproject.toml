@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retail-analytics"
+version = "1.0.0"
+description = "Retail sales analytics, shelf allocation analysis, and demand forecasting pipeline."
+requires-python = ">=3.10"
+dependencies = [
+    "fpdf2>=2.8,<3",
+    "joblib>=1.4,<2",
+    "lightgbm>=4.3,<5",
+    "matplotlib>=3.8,<4",
+    "numpy>=1.26,<3",
+    "openpyxl>=3.1,<4",
+    "pandas>=2.2,<4",
+    "scikit-learn>=1.6,<2",
+    "scipy>=1.13,<2",
+    "seaborn>=0.13,<1",
+    "shap>=0.46,<1",
+    "xgboost>=2.1,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

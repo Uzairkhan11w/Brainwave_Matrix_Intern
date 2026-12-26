@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# Web build artifacts
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+web/.env*
+!web/.env.example
+
+# Generated local logs
+logs/*.log
+!logs/.gitkeep

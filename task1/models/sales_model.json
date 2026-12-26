@@ -1,0 +1,185 @@
+{
+  "model_name": "Ridge (Outlet x MRP)",
+  "intercept": 10.678327,
+  "outlet_levels": [
+    "OUT010",
+    "OUT013",
+    "OUT017",
+    "OUT018",
+    "OUT019",
+    "OUT027",
+    "OUT035",
+    "OUT045",
+    "OUT046",
+    "OUT049"
+  ],
+  "type_levels": [
+    "Baking Goods",
+    "Breads",
+    "Breakfast",
+    "Canned",
+    "Dairy",
+    "Frozen Foods",
+    "Fruits and Vegetables",
+    "Hard Drinks",
+    "Health and Hygiene",
+    "Household",
+    "Meat",
+    "Others",
+    "Seafood",
+    "Snack Foods",
+    "Soft Drinks",
+    "Starchy Foods"
+  ],
+  "fat_levels": [
+    "Low Fat",
+    "Non-Edible",
+    "Regular"
+  ],
+  "coefficients": {
+    "ProductVisibility": -92.332816,
+    "Weight": -0.727802,
+    "OutletID=OUT010": -20.11028,
+    "OutletID=OUT013": -127.81157,
+    "OutletID=OUT017": -26.597461,
+    "OutletID=OUT018": -66.171397,
+    "OutletID=OUT019": 25.145504,
+    "OutletID=OUT027": 165.001418,
+    "OutletID=OUT035": -36.728085,
+    "OutletID=OUT045": 6.64781,
+    "OutletID=OUT046": 130.003962,
+    "OutletID=OUT049": -47.538478,
+    "MRP*OUT010": 2.619695,
+    "MRP*OUT013": 17.198751,
+    "MRP*OUT017": 17.019055,
+    "MRP*OUT018": 14.582159,
+    "MRP*OUT019": 2.320083,
+    "MRP*OUT027": 25.270532,
+    "MRP*OUT035": 17.327445,
+    "MRP*OUT045": 15.532427,
+    "MRP*OUT046": 15.160214,
+    "MRP*OUT049": 17.112422,
+    "ProductType=Baking Goods": 2.346985,
+    "ProductType=Breads": 13.798141,
+    "ProductType=Breakfast": 15.746628,
+    "ProductType=Canned": 28.959359,
+    "ProductType=Dairy": -38.703223,
+    "ProductType=Frozen Foods": -28.167894,
+    "ProductType=Fruits and Vegetables": 29.991702,
+    "ProductType=Hard Drinks": -31.139103,
+    "ProductType=Health and Hygiene": 4.050585,
+    "ProductType=Household": -23.563671,
+    "ProductType=Meat": 4.31876,
+    "ProductType=Others": -10.964218,
+    "ProductType=Seafood": 219.15985,
+    "ProductType=Snack Foods": -3.962712,
+    "ProductType=Soft Drinks": 1.099777,
+    "ProductType=Starchy Foods": 27.301275,
+    "FatContent=Low Fat": -10.088269,
+    "FatContent=Non-Edible": -14.620266,
+    "FatContent=Regular": 20.735786
+  },
+  "outlet_residual_std": {
+    "OUT010": 226.06,
+    "OUT013": 1090.51,
+    "OUT017": 1130.33,
+    "OUT018": 1029.92,
+    "OUT019": 213.37,
+    "OUT027": 1444.39,
+    "OUT035": 1111.32,
+    "OUT045": 1093.62,
+    "OUT046": 1140.52,
+    "OUT049": 1090.32
+  },
+  "outlet_mean_sales": {
+    "OUT010": 339.35,
+    "OUT013": 2299.0,
+    "OUT017": 2340.68,
+    "OUT018": 1995.5,
+    "OUT019": 340.33,
+    "OUT027": 3694.04,
+    "OUT035": 2438.84,
+    "OUT045": 2192.38,
+    "OUT046": 2277.84,
+    "OUT049": 2348.35
+  },
+  "cv_metrics": {
+    "rmse": 1075.25,
+    "mae": 752.7,
+    "medae": 497.35,
+    "r2": 0.6029,
+    "fold_rmse_std": 34.54
+  },
+  "outlet_meta": {
+    "OUT010": {
+      "outlet_type": "Grocery Store",
+      "location_type": "Tier 3",
+      "outlet_size": "Small",
+      "mean_visibility": 0.10663,
+      "establishment_year": 1998
+    },
+    "OUT013": {
+      "outlet_type": "Supermarket Type1",
+      "location_type": "Tier 3",
+      "outlet_size": "High",
+      "mean_visibility": 0.06412,
+      "establishment_year": 1987
+    },
+    "OUT017": {
+      "outlet_type": "Supermarket Type1",
+      "location_type": "Tier 2",
+      "outlet_size": "Small",
+      "mean_visibility": 0.0652,
+      "establishment_year": 2007
+    },
+    "OUT018": {
+      "outlet_type": "Supermarket Type2",
+      "location_type": "Tier 3",
+      "outlet_size": "Medium",
+      "mean_visibility": 0.06579,
+      "establishment_year": 2009
+    },
+    "OUT019": {
+      "outlet_type": "Grocery Store",
+      "location_type": "Tier 1",
+      "outlet_size": "Small",
+      "mean_visibility": 0.11395,
+      "establishment_year": 1985
+    },
+    "OUT027": {
+      "outlet_type": "Supermarket Type3",
+      "location_type": "Tier 3",
+      "outlet_size": "Medium",
+      "mean_visibility": 0.06302,
+      "establishment_year": 1985
+    },
+    "OUT035": {
+      "outlet_type": "Supermarket Type1",
+      "location_type": "Tier 2",
+      "outlet_size": "Small",
+      "mean_visibility": 0.06494,
+      "establishment_year": 2004
+    },
+    "OUT045": {
+      "outlet_type": "Supermarket Type1",
+      "location_type": "Tier 2",
+      "outlet_size": "Small",
+      "mean_visibility": 0.0646,
+      "establishment_year": 2002
+    },
+    "OUT046": {
+      "outlet_type": "Supermarket Type1",
+      "location_type": "Tier 1",
+      "outlet_size": "Small",
+      "mean_visibility": 0.06541,
+      "establishment_year": 1997
+    },
+    "OUT049": {
+      "outlet_type": "Supermarket Type1",
+      "location_type": "Tier 1",
+      "outlet_size": "Medium",
+      "mean_visibility": 0.06553,
+      "establishment_year": 1999
+    }
+  }
+}
