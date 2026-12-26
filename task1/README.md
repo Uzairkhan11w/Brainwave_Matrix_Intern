@@ -7,10 +7,27 @@
 </p>
 
 <p>
+  <a href="https://salesanalytics.pages.dev/">
+    <img src="https://img.shields.io/badge/Launch_Live_App-salesanalytics.pages.dev-155e4b?style=for-the-badge&labelColor=0b2e25&logo=cloudflarepages&logoColor=white" alt="Launch Live App" />
+  </a>
+</p>
+
+<p>
   <img src="https://img.shields.io/badge/Training_Rows-8%2C523-155e4b?style=flat-square&labelColor=0b2e25" alt="Training Rows 8,523" />
   <img src="https://img.shields.io/badge/Holdout_Rows-5%2C681-475569?style=flat-square&labelColor=1e293b" alt="Holdout Rows 5,681" />
-  <img src="https://img.shields.io/badge/5--Fold_CV_R%C2%B2-0.603-155e4b?style=flat-square&labelColor=0b2e25" alt="5-Fold CV R2 0.603" />
-  <img src="https://img.shields.io/badge/RMSE-1%2C075.2-155e4b?style=flat-square&labelColor=0b2e25" alt="RMSE 1075.2" />
+  <img src="https://img.shields.io/badge/5--Fold_CV_R%C2%B2-0.603-0f766e?style=flat-square&labelColor=064e3b" alt="5-Fold CV R2 0.603" />
+  <img src="https://img.shields.io/badge/RMSE-1%2C075.2-b4532a?style=flat-square&labelColor=431407" alt="RMSE 1075.2" />
+  <img src="https://img.shields.io/badge/Hosting-Cloudflare_Pages-f97316?style=flat-square&labelColor=7c2d12&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages" />
+  <img src="https://img.shields.io/badge/Tests-3%2F3_passing-10b981?style=flat-square&labelColor=064e3b&logo=pytest&logoColor=white" alt="Tests 3/3 passing" />
+</p>
+
+<p>
+  <a href="https://salesanalytics.pages.dev/"><strong>Live App</strong></a> &nbsp;/&nbsp;
+  <a href="#key-findings">Findings</a> &nbsp;/&nbsp;
+  <a href="#forecasting-benchmarks-5-fold-cv">Benchmarks</a> &nbsp;/&nbsp;
+  <a href="#visual-summary">Visuals</a> &nbsp;/&nbsp;
+  <a href="#web-app-web">Web App</a> &nbsp;/&nbsp;
+  <a href="#quickstart">Quickstart</a>
 </p>
 
 </div>
